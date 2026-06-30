@@ -1,0 +1,6 @@
+{
+  "name": "Stylimior",
+  "description": "Luxury Fashion & Premium Apparel Manufacturing. Fully compliant OEM/ODM private label production hubs based in Pakistan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
